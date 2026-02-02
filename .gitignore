@@ -1,0 +1,19 @@
+# Xcode
+DerivedData/
+build/
+
+# Xcode user-specific stuff (do not commit)
+*.xcuserstate
+*.xcuserdata/
+**/*.xcuserdata/
+G1S.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# macOS
+.DS_Store
+
+# SwiftPM (if added later)
+.build/
+
+# Secrets
+*.env
